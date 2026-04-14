@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* CARROSSEL TELA CHEIA */
+.carousel {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  display: none;
+}
+
+.carousel img.active {
+  display: block;
+}
+
+/* HEADER */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* SEÇÕES */
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* BOTÃO AJUDA */
+.btn-ajuda {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: 2px solid #1e3a8a;
+  border-radius: 8px;
+  text-decoration: none;
+}
